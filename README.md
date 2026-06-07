@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on building my Data Analytics portfolio, including projects in Python, SQL, and Power BI. My focus right now is on data cleaning, exploratory analysis, and creating clear, insightful dashboards.
+- 🌱 I’m currently learning advanced SQL, Power BI data modeling, and Python for data analysis.
 <!--
 **liudmyla-mysenko/liudmyla-mysenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
